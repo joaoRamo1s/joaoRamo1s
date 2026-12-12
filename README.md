@@ -38,8 +38,9 @@ Olá! Sou João Guilherme, tenho 22 anos, moro em Volta Redonda - RJ e estou no 
     align="left" 
     alt="GitHub Stats" 
     height="180" 
-    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=joaoRamo1s&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
-  />
+    src="https://img.wattpad.com/7f0854601b668a16424a1e40bd2a1d9fb9a67c88/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f776174747061642d6d656469612d736572766963652f53746f7279496d6167652f38773272694d64394a544b3372673d3d2d3839303033343138342e313631313438376637333361366365333134383932353238353532382e676966
+
+  >/
   <img 
     align="left" 
     alt="Top Langs" 
